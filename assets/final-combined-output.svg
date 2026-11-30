@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Final combined prompt output: electric city bus</title>
+<desc id="desc">A polished landscape illustration of a blue electric city bus travelling through a clean green city in daylight.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9bdcff"/><stop offset=".62" stop-color="#e5f7ff"/><stop offset="1" stop-color="#f7fbf2"/></linearGradient>
+ <linearGradient id="road" x2="0" y2="1"><stop stop-color="#53677c"/><stop offset="1" stop-color="#172d45"/></linearGradient>
+ <linearGradient id="bus" x2="0" y2="1"><stop stop-color="#2b9cf2"/><stop offset=".52" stop-color="#0874d1"/><stop offset="1" stop-color="#064a9b"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#153e62"/><stop offset="1" stop-color="#5cb9e9"/></linearGradient>
+ <linearGradient id="white" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dcebf6"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1320" cy="145" r="68" fill="#fff5c7" opacity=".85"/>
+<g fill="#fff" opacity=".58"><ellipse cx="290" cy="160" rx="150" ry="35"/><ellipse cx="370" cy="145" rx="100" ry="42"/><ellipse cx="1020" cy="115" rx="130" ry="28"/></g>
+<!-- distant skyline -->
+<g fill="#9ab9ca" opacity=".8">
+<path d="M0 455V330h95v125M110 455V275h80v180M205 455V355h110v100M325 455V300h75v155M415 455V365h120v90M550 455V250h92v205M665 455V330h105v125M790 455V285h90v170M905 455V345h105v110M1030 455V260h92v195M1140 455V330h125v125M1285 455V290h90v165M1390 455V350h110v105M1510 455V310h90v145"/>
+</g>
+<g stroke="#eaf6fb" stroke-width="8" opacity=".6"><path d="M145 275v180M588 250v205M1075 260v195M1328 290v165"/></g>
+<!-- green park -->
+<path d="M0 470Q300 405 560 470T1100 455T1600 460V650H0Z" fill="#7fc88b"/>
+<g fill="#27895e"><circle cx="95" cy="450" r="64"/><circle cx="165" cy="455" r="54"/><circle cx="1440" cy="445" r="78"/><circle cx="1510" cy="465" r="55"/><circle cx="1170" cy="470" r="52"/></g>
+<g fill="#55ad72"><circle cx="115" cy="425" r="43"/><circle cx="1460" cy="415" r="52"/><circle cx="1190" cy="445" r="37"/></g>
+<!-- road -->
+<path d="M0 610Q800 560 1600 610V900H0Z" fill="url(#road)"/>
+<path d="M0 635Q800 590 1600 635" fill="none" stroke="#d8e5ee" stroke-width="9" opacity=".8"/>
+<path d="M0 815Q800 765 1600 815" fill="none" stroke="#f8d66d" stroke-width="8" stroke-dasharray="90 65" opacity=".9"/>
+<ellipse cx="790" cy="728" rx="550" ry="65" fill="#0b1e31" opacity=".34" filter="url(#shadow)"/>
+<!-- bus wheels behind body -->
+<g><circle cx="410" cy="685" r="78" fill="#10243a"/><circle cx="410" cy="685" r="48" fill="#aab9c5"/><circle cx="410" cy="685" r="24" fill="#536a7d"/>
+<circle cx="1010" cy="678" r="78" fill="#10243a"/><circle cx="1010" cy="678" r="48" fill="#aab9c5"/><circle cx="1010" cy="678" r="24" fill="#536a7d"/></g>
+<!-- bus body -->
+<path d="M205 410Q210 355 275 340L1010 340Q1100 350 1140 425L1195 620Q1208 650 1175 666L250 688Q200 682 194 640Z" fill="url(#bus)" stroke="#073f82" stroke-width="10"/>
+<path d="M270 355Q295 332 350 332H1000Q1060 340 1095 395L1110 465H245Z" fill="url(#white)"/>
+<!-- windows -->
+<path d="M300 365H990Q1030 370 1055 410L1070 472H270L280 400Q282 375 300 365Z" fill="url(#glass)" stroke="#d8f2ff" stroke-width="9"/>
+<g stroke="#bce9ff" stroke-width="8" opacity=".85"><path d="M430 366V472M585 366V472M740 366V472M895 366V472"/></g>
+<path d="M295 390L1005 390" stroke="#8ed8fa" stroke-width="5" opacity=".45"/>
+<!-- front windshield -->
+<path d="M1080 414Q1110 420 1128 472L1160 585L1090 600L1020 472L1010 414Z" fill="url(#glass)" stroke="#d8f2ff" stroke-width="8"/>
+<path d="M1090 435L1128 475" stroke="#a9e6ff" stroke-width="7" opacity=".7"/>
+<!-- lower bus panels -->
+<path d="M220 505H1080L1147 620Q1160 645 1125 650L250 670Q220 666 215 640Z" fill="#0873c9"/>
+<path d="M230 584Q640 620 1115 575L1140 632Q1125 652 1090 653L250 670Q220 665 215 635Z" fill="#f8fbff"/>
+<path d="M250 625Q620 660 1110 610" fill="none" stroke="#22a4ef" stroke-width="18"/>
+<text x="660" y="615" font-family="Arial,sans-serif" font-size="50" font-weight="800" fill="#07549d" text-anchor="middle">ELECTRIC CITY</text>
+<text x="660" y="647" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5" fill="#4e6d85" text-anchor="middle">ZERO EMISSIONS • CLEANER JOURNEYS</text>
+<!-- destination board -->
+<rect x="475" y="375" width="300" height="54" rx="12" fill="#082b4c" opacity=".95"/>
+<text x="625" y="411" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#ffe68a" text-anchor="middle">CITY • GREEN LINE</text>
+<!-- lights and details -->
+<path d="M1090 600l70 -15 18 35 -76 13Z" fill="#fff4c7"/><path d="M220 598l55 4 -5 26 -50 -5Z" fill="#fff0a8"/>
+<rect x="245" y="515" width="28" height="44" rx="5" fill="#f8d66d"/><rect x="1060" y="500" width="18" height="42" rx="5" fill="#f8d66d"/>
+<path d="M300 490H1040" stroke="#bdeaff" stroke-width="4" opacity=".5"/>
+<!-- front bumper -->
+<path d="M1080 654L1170 640L1184 668Q1182 684 1155 686L1080 688Z" fill="#d8e6ef" stroke="#fff" stroke-width="5"/>
+<!-- trees foreground -->
+<g><path d="M90 615v115M1500 590v145" stroke="#725b42" stroke-width="22"/><g fill="#238452"><circle cx="90" cy="585" r="75"/><circle cx="45" cy="620" r="48"/><circle cx="145" cy="630" r="48"/><circle cx="1500" cy="565" r="82"/><circle cx="1450" cy="610" r="52"/><circle cx="1550" cy="615" r="52"/></g><g fill="#54b878"><circle cx="80" cy="560" r="45"/><circle cx="1490" cy="535" r="50"/></g></g>
+<!-- top title -->
+<rect x="54" y="42" width="520" height="100" rx="24" fill="#ffffff" opacity=".78"/>
+<text x="88" y="108" font-family="Arial,sans-serif" font-size="46" font-weight="800" fill="#083b69">CLEAN CITY. SMARTER MOBILITY.</text>
+<text x="88" y="177" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#1c638a">Sustainable public transport for everyone</text>
+<!-- bottom label -->
+<rect x="1110" y="765" width="430" height="88" rx="22" fill="#062b50" opacity=".92" stroke="#8bdcff" stroke-width="3"/>
+<text x="1325" y="802" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#9fe5ff" text-anchor="middle">THE FUTURE OF CITY TRAVEL</text>
+<text x="1325" y="833" font-family="Arial,sans-serif" font-size="25" font-weight="800" fill="#ffffff" text-anchor="middle">Electric • Efficient • Eco-friendly</text>
+</svg>
