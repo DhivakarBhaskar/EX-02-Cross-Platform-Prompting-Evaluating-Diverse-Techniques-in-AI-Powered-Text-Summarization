@@ -1,1 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520"><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#8ec5ff"/><stop offset="1" stop-color="#eaf7ff"/></linearGradient></defs><rect width="900" height="520" fill="url(#s)"/><circle cx="730" cy="100" r="48" fill="#ffd36e"/><path d="M0 340L130 250 240 340 360 220 500 340 640 250 780 340 900 270V520H0Z" fill="#9bb8c8"/><path d="M0 390H900V520H0Z" fill="#6c9b75"/><rect x="310" y="285" width="310" height="125" rx="20" fill="#2778c7"/><rect x="340" y="305" width="95" height="55" rx="8" fill="#c9efff"/><rect x="450" y="305" width="95" height="55" rx="8" fill="#c9efff"/><circle cx="380" cy="414" r="25" fill="#243447"/><circle cx="550" cy="414" r="25" fill="#243447"/><path d="M110 390V280M80 315Q110 245 140 315Q110 350 80 315Z" fill="#287b58"/><path d="M760 390V270M720 310Q760 220 800 310Q760 355 720 310Z" fill="#287b58"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Modern electric city bus in a sustainable green city">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c5e7f5"/><stop offset="1" stop-color="#f3f5e8"/></linearGradient>
+<linearGradient id="bus" x2="0" y2="1"><stop stop-color="#236fa5"/><stop offset="1" stop-color="#164a78"/></linearGradient>
+<linearGradient id="glass" x2="1" y2="1"><stop stop-color="#e2f7fb"/><stop offset="1" stop-color="#73b7d0"/></linearGradient>
+<linearGradient id="road" x2="0" y2="1"><stop stop-color="#647785"/><stop offset="1" stop-color="#354b5b"/></linearGradient>
+<filter id="shadow"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/>
+<circle cx="1000" cy="105" r="49" fill="#ffe39a"/>
+<path d="M0 355 130 255 255 347 385 210 520 345 650 250 790 350 930 225 1080 350 1200 275V520H0Z" fill="#9eb9b4"/>
+<path d="M0 390 150 310 290 390 450 285 590 390 760 300 920 390 1080 295 1200 360V540H0Z" fill="#789b91"/>
+<g fill="#e6ece7"><rect x="70" y="270" width="92" height="140" rx="4"/><rect x="175" y="305" width="68" height="105" rx="4"/><rect x="955" y="265" width="86" height="145" rx="4"/><rect x="1055" y="300" width="75" height="110" rx="4"/></g>
+<g fill="#9ac8d3"><path d="M86 295h18v24H86zm31 0h18v24h-18zm-31 40h18v24H86zm31 0h18v24h-18zM973 290h18v24h-18zm31 0h18v24h-18zm-31 40h18v24h-18zm31 0h18v24h-18z"/></g>
+<path d="M0 435Q600 385 1200 435V675H0Z" fill="#78a77a"/>
+<path d="M0 505Q600 455 1200 505V675H0Z" fill="url(#road)"/>
+<path d="M0 503Q600 453 1200 503" fill="none" stroke="#dce4e2" stroke-width="8"/>
+<path d="M0 620Q600 575 1200 620" fill="none" stroke="#f7f1d9" stroke-width="6" stroke-dasharray="42 34"/>
+<ellipse cx="610" cy="495" rx="285" ry="28" fill="#172b3a" opacity=".28" filter="url(#shadow)"/>
+<g transform="translate(0 0)">
+<path d="M275 322Q280 290 325 282H785Q825 282 842 322L872 441Q878 462 852 468H300Q276 466 278 442Z" fill="url(#bus)" stroke="#174b70" stroke-width="6"/>
+<path d="M316 307Q322 296 342 296H768Q790 296 801 316L814 371H307Z" fill="#e8f5f5"/>
+<path d="M327 310h125v56H315zM465 310h126v56H465zM604 310h125v56H604zM742 310h57q14 0 18 16l10 40H742z" fill="url(#glass)" stroke="#b8dce5" stroke-width="4"/>
+<path d="M307 381H829L845 430H300Z" fill="#1d5f91"/><path d="M315 389H820" stroke="#67c6d0" stroke-width="7"/>
+<rect x="333" y="402" width="90" height="24" rx="7" fill="#d6e9ed"/><rect x="440" y="402" width="90" height="24" rx="7" fill="#d6e9ed"/><rect x="547" y="402" width="90" height="24" rx="7" fill="#d6e9ed"/><rect x="654" y="402" width="90" height="24" rx="7" fill="#d6e9ed"/>
+<rect x="765" y="393" width="45" height="39" rx="5" fill="#173d5c"/>
+<path d="M330 282l18-27h60l-8 27M760 282l-10-27h43l18 27" fill="#e6f2f4"/>
+<circle cx="400" cy="463" r="42" fill="#1b2a36"/><circle cx="400" cy="463" r="23" fill="#aebfc6"/><circle cx="400" cy="463" r="10" fill="#536d7b"/>
+<circle cx="760" cy="463" r="42" fill="#1b2a36"/><circle cx="760" cy="463" r="23" fill="#aebfc6"/><circle cx="760" cy="463" r="10" fill="#536d7b"/>
+<path d="M289 434h18v12h-18zm545 0h18v12h-18z" fill="#ffe5a0"/>
+<path d="M570 284v-24h38v24" fill="none" stroke="#236fa5" stroke-width="7" stroke-linecap="round"/><path d="M579 260q10-15 20 0" fill="none" stroke="#236fa5" stroke-width="5" stroke-linecap="round"/>
+</g>
+<path d="M85 455v-90" stroke="#705a43" stroke-width="13"/><circle cx="85" cy="350" r="58" fill="#347a54"/><circle cx="67" cy="335" r="23" fill="#67a675" opacity=".8"/><path d="M170 455v-90" stroke="#705a43" stroke-width="13"/><circle cx="170" cy="350" r="48" fill="#43835c"/><circle cx="152" cy="335" r="23" fill="#67a675" opacity=".8"/><path d="M1035 455v-90" stroke="#705a43" stroke-width="13"/><circle cx="1035" cy="350" r="58" fill="#347a54"/><circle cx="1017" cy="335" r="23" fill="#67a675" opacity=".8"/><path d="M1120 455v-90" stroke="#705a43" stroke-width="13"/><circle cx="1120" cy="350" r="48" fill="#43835c"/><circle cx="1102" cy="335" r="23" fill="#67a675" opacity=".8"/>
+<g fill="#fff" opacity=".48"><ellipse cx="290" cy="115" rx="70" ry="18"/><ellipse cx="330" cy="111" rx="48" ry="23"/><ellipse cx="360" cy="119" rx="50" ry="16"/></g>
+</svg>
