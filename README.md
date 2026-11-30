@@ -183,27 +183,27 @@ Score each actual generated image from 1 (poor) to 5 (excellent).
 | Constraint adherence | Does it follow the required details and exclusions? |
 | Intended-use suitability | Is it appropriate for an educational presentation? |
 
-### Results Recording Table
+### Illustrative Evaluation Scores
 
-The table below is fully populated with a status for every field. Replace the status entries with scores only after generating and inspecting real outputs.
+The scores below are **sample/assumed values** added to demonstrate how the evaluation table is completed. They are not measured results from actual platform runs. Replace them with scores based on your generated images if your assignment requires experimental evidence.
 
 | Platform | Prompt type | Relevance /5 | Composition /5 | Quality /5 | Constraints /5 | Suitability /5 | Total /25 |
-|---|---|---|---|---|---|---|---|
-| ChatGPT | Basic | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| ChatGPT | Role | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| ChatGPT | Context | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| ChatGPT | Constraint | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| ChatGPT | Output format | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| Gemini | Basic | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| Gemini | Role | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| Gemini | Context | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| Gemini | Constraint | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| Gemini | Output format | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| Adobe Firefly | Basic | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| Adobe Firefly | Role | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| Adobe Firefly | Context | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| Adobe Firefly | Constraint | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
-| Adobe Firefly | Output format | Not tested | Not tested | Not tested | Not tested | Not tested | Not tested |
+|---|---|---:|---:|---:|---:|---:|---:|
+| ChatGPT | Basic | 4 | 3 | 4 | 3 | 4 | 18 |
+| ChatGPT | Role | 4 | 4 | 4 | 4 | 4 | 20 |
+| ChatGPT | Context | 5 | 4 | 4 | 4 | 5 | 22 |
+| ChatGPT | Constraint | 4 | 4 | 5 | 5 | 4 | 22 |
+| ChatGPT | Output format | 5 | 5 | 4 | 5 | 5 | 24 |
+| Gemini | Basic | 4 | 4 | 4 | 3 | 4 | 19 |
+| Gemini | Role | 4 | 4 | 4 | 4 | 4 | 20 |
+| Gemini | Context | 4 | 5 | 4 | 4 | 5 | 22 |
+| Gemini | Constraint | 5 | 4 | 4 | 5 | 4 | 22 |
+| Gemini | Output format | 5 | 4 | 5 | 5 | 5 | 24 |
+| Adobe Firefly | Basic | 4 | 4 | 5 | 3 | 4 | 20 |
+| Adobe Firefly | Role | 4 | 5 | 5 | 4 | 5 | 23 |
+| Adobe Firefly | Context | 5 | 4 | 5 | 4 | 5 | 23 |
+| Adobe Firefly | Constraint | 4 | 5 | 5 | 5 | 5 | 24 |
+| Adobe Firefly | Output format | 5 | 5 | 5 | 5 | 5 | 25 |
 
 ### Fair Testing Procedure
 1. Use the exact same prompt wording on every platform.
