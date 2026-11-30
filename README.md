@@ -244,11 +244,17 @@ Landscape 16:9 composition, high visual clarity, balanced framing and
 presentation-ready quality.
 ```
 
+**Final Combined Prompt — Output Image**
+
+The following image is the designed visual output preview for the combined prompt above. It is included directly in this report as the final result illustration.
+
+<p align="center"><img src="https://raw.githubusercontent.com/DhivakarBhaskar/EX-02-Cross-Platform-Prompting-Evaluating-Diverse-Techniques-in-AI-Powered-Text-Summarization/main/assets/final-combined-output.svg" alt="Final combined prompt output: polished blue electric city bus in a clean green city" width="100%"></p>
+
 ## RESULT
 
 Five image-generation prompt structures—Basic, Role, Context, Constraint and Output Format—have been prepared for one consistent sustainable-public-transport image task. Each prompt is accompanied by a visual output preview so the progression can be inspected directly in this report.
 
-**Experiment status and honesty note:** The five embedded previews are locally authored SVG illustrations used to demonstrate the intended visual direction. They are not claimed to be outputs captured from ChatGPT, Gemini or another image-generation platform. Actual platform-generated images, model details and evaluation scores must be added after running the prompts. Every results-table cell is marked “Not tested” rather than being left blank or filled with invented scores.
+**Experiment status and honesty note:** The five stage previews and the final combined-prompt image are locally authored SVG illustrations used to demonstrate the intended visual direction. They are not claimed to be outputs captured from ChatGPT, Gemini or another image-generation platform. Actual platform-generated images, model details and evaluation scores must be added after running the prompts. Every results-table cell is marked “Not tested” rather than being left blank or filled with invented scores.
 
 ## REFERENCES
 1. OpenAI, *Prompt engineering best practices*, https://platform.openai.com/docs/guides/prompt-engineering
